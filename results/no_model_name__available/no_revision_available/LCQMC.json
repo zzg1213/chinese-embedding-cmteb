@@ -1,0 +1,27 @@
+{
+  "dataset_revision": "17f9b096f80380fce5ed12a9be8be7784b337daf",
+  "task_name": "LCQMC",
+  "mteb_version": "2.12.30",
+  "scores": {
+    "test": [
+      {
+        "pearson": 0.60566,
+        "spearman": 0.673416,
+        "cosine_pearson": 0.60566,
+        "cosine_spearman": 0.673416,
+        "manhattan_pearson": 0.663974,
+        "manhattan_spearman": 0.683572,
+        "euclidean_pearson": 0.664275,
+        "euclidean_spearman": 0.683774,
+        "main_score": 0.673416,
+        "hf_subset": "default",
+        "languages": [
+          "cmn-Hans"
+        ]
+      }
+    ]
+  },
+  "evaluation_time": 14.640635967254639,
+  "kg_co2_emissions": null,
+  "date": null
+}

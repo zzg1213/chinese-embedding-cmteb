@@ -1,0 +1,44 @@
+{
+  "dataset_revision": "0f319b1142f28d00e055a6770f3f726ae9b7d865",
+  "task_name": "ATEC",
+  "mteb_version": "2.12.30",
+  "scores": {
+    "validation": [
+      {
+        "pearson": 0.261636,
+        "spearman": 0.265542,
+        "cosine_pearson": 0.261636,
+        "cosine_spearman": 0.265542,
+        "manhattan_pearson": 0.282255,
+        "manhattan_spearman": 0.26792,
+        "euclidean_pearson": 0.278466,
+        "euclidean_spearman": 0.264889,
+        "main_score": 0.265542,
+        "hf_subset": "default",
+        "languages": [
+          "cmn-Hans"
+        ]
+      }
+    ],
+    "test": [
+      {
+        "pearson": 0.26553,
+        "spearman": 0.269508,
+        "cosine_pearson": 0.26553,
+        "cosine_spearman": 0.269508,
+        "manhattan_pearson": 0.291952,
+        "manhattan_spearman": 0.275188,
+        "euclidean_pearson": 0.288372,
+        "euclidean_spearman": 0.272054,
+        "main_score": 0.269508,
+        "hf_subset": "default",
+        "languages": [
+          "cmn-Hans"
+        ]
+      }
+    ]
+  },
+  "evaluation_time": 29.478455781936646,
+  "kg_co2_emissions": null,
+  "date": null
+}

@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "task": "AFQMC",
+      "split": "validation",
+      "main_metric": "main_score",
+      "main_score": 0.191321,
+      "json_path": "results/no_model_name__available/no_revision_available/AFQMC.json"
+    },
+    {
+      "task": "ATEC",
+      "split": "test",
+      "main_metric": "main_score",
+      "main_score": 0.269508,
+      "json_path": "results/no_model_name__available/no_revision_available/ATEC.json"
+    },
+    {
+      "task": "BQ",
+      "split": "test",
+      "main_metric": "main_score",
+      "main_score": 0.413216,
+      "json_path": "results/no_model_name__available/no_revision_available/BQ.json"
+    },
+    {
+      "task": "LCQMC",
+      "split": "test",
+      "main_metric": "main_score",
+      "main_score": 0.673416,
+      "json_path": "results/no_model_name__available/no_revision_available/LCQMC.json"
+    }
+  ]
+}

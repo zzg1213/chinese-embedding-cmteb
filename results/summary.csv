@@ -1,0 +1,5 @@
+task,split,main_metric,main_score,json_path
+AFQMC,validation,main_score,0.191321,results/no_model_name__available/no_revision_available/AFQMC.json
+ATEC,test,main_score,0.269508,results/no_model_name__available/no_revision_available/ATEC.json
+BQ,test,main_score,0.413216,results/no_model_name__available/no_revision_available/BQ.json
+LCQMC,test,main_score,0.673416,results/no_model_name__available/no_revision_available/LCQMC.json
